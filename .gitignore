@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+plots/
+results/
+
+---
+
+# Step 7 — Add Files
+
+```bash id="jlwm1q"
+git add .
